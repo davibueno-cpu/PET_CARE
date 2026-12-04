@@ -5,8 +5,8 @@ API REST da clínica veterinária PetCare, com tutores e pets. É a mesma API do
 ## Integrantes
 
 - Kailan
-- (nome do integrante 2)
-- (nome do integrante 3)
+- Davi Teles
+- Lucas Memória
 
 ## Como rodar
 
